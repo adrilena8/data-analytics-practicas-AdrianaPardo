@@ -1,10 +1,10 @@
-CREATE TABLE Clientes(
-Id_cliente int NOT NULL IDENTITY(1,1) PRIMARY KEY,
+CREATE TABLE clientes(
+id_cliente int NOT NULL IDENTITY(1,1) PRIMARY KEY,
 nombre varchar(100) NOT NULL,
 perfil_bio varchar (300) NOT NULL,
 fecha_registro date NOT NULL,
 )
-CREATE TABLE Productos(
+CREATE TABLE productos(
 id_producto int NOT NULL IDENTITY(1,1) PRIMARY KEY,
 descripcion varchar(255) NOT NULL,
 precio DECIMAL(10, 2) NOT NULL,
