@@ -2,7 +2,7 @@
 -- Autor: Adriana Pardo
 -- Fecha: 22/12/2026
 
-── SECCIÓN DDL ──────────────────────────
+--── SECCIÓN DDL ──────────────────────────
 DROP TABLE IF EXISTS inventario;
 
 CREATE TABLE inventario(
@@ -14,14 +14,14 @@ stock_actual INT NOT NULL,
 stock_minimo INT NOT NULL,
 fecha_ingreso DATE NOT NULL, 
 activo BIT NOT NULL
-)
+);
 
 -- INT: número entero porque funciona como identificador.
 -- VARCHAR(100): permite almacenar nombres de hasta 100 caracteres.
 -- DATE: permite almacenar fechas sin horarios.
 -- DECIMAL(10,2): permite almacenar números de hasta 10 dígitos, incluyendo 2 decimales.
   
-── SECCIÓN DML ──────────────────────────
+--── SECCIÓN DML ──────────────────────────
 INSERT INTO inventario
 (nombre_producto, categoria, precio_unitario, stock_actual, stock_minimo, fecha_ingreso, activo)
 VALUES
