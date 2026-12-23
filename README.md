@@ -1,22 +1,23 @@
 # Data Analytics - Prácticas
 **Alumna:** Adriana Pardo  
-**Módulo 3:** Introducción a SQL y Sublenguajes  
-**Unidad 1:** Diseño de esquemas con DDL y tipos de datos  
+**Módulo:** Introducción a SQL y Sublenguajes  
+**Caso de Estudio:** BodegaTech  
 
 ---
 
-## 📄 Descripción del ejercicio
-Este proyecto contiene el diseño e implementación del esquema relacional para el caso de estudio **RetailPro**, aplicando normalización hasta Tercera Forma Normal (3NF) y nomenclatura uniforme en `snake_case`.
+## 🍷 Descripción del proyecto
+Este repositorio contiene el script SQL correspondiente al modelo de datos para el caso de estudio **BodegaTech**. 
 
-Incluye:
-- Creación de tablas (`clientes`, `productos`, entre otras).
-- Definición de restricciones de integridad (claves primarias `PRIMARY KEY` y foráneas `FOREIGN KEY`).
-- Carga inicial de datos de prueba para validar el modelo.
+El script implementa:
+- Diseño del esquema relacional normalizado (cumpliendo con 2NF y 3NF).
+- Sentencias DDL para la creación de tablas con convenciones en `snake_case` (por ejemplo: `clientes`, `productos`, `ventas` o las entidades correspondientes a la bodega).
+- Restricciones de integridad referencial: claves primarias (`PRIMARY KEY`) y foráneas (`FOREIGN KEY`).
+- Sentencias DML (`INSERT`) con la carga inicial de registros para validar la consistencia del modelo.
 
 ---
 
 ## 🛠️ Requisitos
-- Un motor o cliente de base de datos SQL (por ejemplo: MySQL Workbench, DBeaver, pgAdmin o terminal SQL).
+- Cliente o motor de base de datos SQL (MySQL Workbench, DBeaver, pgAdmin o terminal).
 
 ---
 
@@ -26,4 +27,3 @@ Incluye:
    ```bash
    git clone https://github.com/adrilena8/data-analytics-practicas-AdrianaPardo.git
    cd data-analytics-practicas-AdrianaPardo
-
