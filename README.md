@@ -1,56 +1,41 @@
-# Data Analytics - Prácticas de SQL
+# Data Analytics - Prácticas y Entregables
 **Alumna:** Adriana Pardo  
 **Curso:** Data Analytics  
-**Módulo 3:** Introducción a SQL y Sublenguajes  
+
+Repositorio dedicado a las prácticas y proyectos del curso. A continuación se detalla cada entrega y ejercicio implementado.
 
 ---
 
-## 📌 Índice de Prácticas
-1. [Práctica 1: Diseño de esquemas con DDL y normalización (RetailPro)](#práctica-1-diseño-de-esquemas-con-ddl-y-normalización---retailpro)
-2. [Práctica 2: Modelo relacional y carga de datos (BodegaTech)](#práctica-2-modelo-relacional-y-carga-de-datos---bodegatech)
+## 📂 Contenido del Repositorio
+
+| **Módulo 3 - Unidad 1** | (DDL) (CREATE TABLE)| [`modulo3_unidad1_diseno.sql`](./modulo3_unidad1_diseno.sql) | Creación de tablas y claves para el modelo de la bodega. 
+| **Módulo 3 - Unidad 5** | DML (INSERT/UPDATE/DELETE) | [`Update modulo3_unidad5_DDL_DML.sql`](./Update modulo3_unidad5_DDL_DML.sql) | Manipulación y carga de datos. |
 
 ---
 
-## Práctica 1: Diseño de esquemas con DDL y normalización - RetailPro
+## 🛠️ Requisitos generales de ejecución
+- Gestor de bases de datos relacionales: MySQL Workbench, DBeaver o PostgreSQL.
 
-### 📄 Descripción
-Diseño e implementación del esquema de base de datos relacional para el caso de estudio **RetailPro**, aplicando conceptos de normalización (hasta 3NF) y nomenclatura uniforme en `snake_case`.
-
-- **Archivo:** `modulo3_unidad1_diseno.sql`
-- **Contenido:**
-  - Sentencias DDL para creación de tablas (`clientes`, `productos`, etc.).
-  - Definición de restricciones de integridad: claves primarias (`PRIMARY KEY`) y foráneas (`FOREIGN KEY`).
-  - Eliminación de dependencias parciales (2NF) y transitivas (3NF).
-  - Carga inicial de datos de prueba (`INSERT INTO`).
-
-### 🚀 Pasos para ejecutar
-1. Abrir el gestor de bases de datos (DBeaver, MySQL Workbench o similar) y conectar al motor.
-2. Abrir y ejecutar el script `modulo3_unidad1_diseno.sql`.
-3. Validar la creación y carga mediante:
-   ```sql
-   SELECT * FROM clientes;
-   SELECT * FROM productos;
-
-
-
-## Práctica 2: Modelo relacional y carga de datos (BodegaTech)
-
-**Caso de Estudio:** BodegaTech  
 ---
 
-## 🍷 Descripción del proyecto
-Este repositorio contiene el script SQL correspondiente al modelo de datos para el caso de estudio **BodegaTech**. 
-El script implementa:
-- Diseño del esquema relacional normalizado (cumpliendo con 2NF y 3NF).
-- Sentencias DDL para la creación de tablas con convenciones en `snake_case` (por ejemplo: `clientes`, `productos`, `ventas` o las entidades correspondientes a la bodega).
-- Restricciones de integridad referencial: claves primarias (`PRIMARY KEY`) y foráneas (`FOREIGN KEY`).
-- Sentencias DML (`INSERT`) con la carga inicial de registros para validar la consistencia del modelo.
+## 📋 Detalle de cada práctica
+
+### 1. RetailPro - Diseño de esquema DDL (Unidad 1)
+- **Archivo:** [`modulo3_unidad1_diseno.sql`](./modulo3_unidad1_diseno.sql)
+- **Objetivo:** Creación del modelo relacional normalizado hasta 3NF con nomenclatura en `snake_case` (`clientes`, `productos`, etc.) y claves primarias/foráneas.
+- **Ejecución:**
+  1. Abrir el archivo en el gestor SQL.
+  2. Ejecutar de forma secuencial.
+  3. Verificar con:
+     ```sql
+     SELECT * FROM clientes;
+     ```
+
+### 2. BodegaTech - Modelo relacional y carga
+- **Archivo:** [`Update modulo3_unidad5_DDL_DML.sql`](.Update modulo3_unidad5_DDL_DML.sql) 
+- **Objetivo:** Implementación del esquema relacional y carga de datos iniciales para el caso BodegaTech.
+- **Ejecución:**
+  1. Ejecutar el script para crear las tablas base y sus relaciones.
+  2. Confirmar la inserción de registros de prueba.
+
 ---
-## 🛠️ Requisitos
-- Cliente o motor de base de datos SQL (MySQL Workbench, DBeaver, pgAdmin o terminal).
----
-## 🚀 Pasos para ejecutar el script
-1. **Clonar el repositorio:**
-   ```bash
-   git clone https://github.com/adrilena8/data-analytics-practicas-AdrianaPardo.git
-   cd data-analytics-practicas-AdrianaPardo
